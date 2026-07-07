@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+# PyInstaller 打包产物
+dist/
+build/
+
+# 用户数据（运行时自动生成）
+data/
+images/
+
+# 数据备份
+data_backup_*
+
+# 临时导入文件
+temp_import.xlsx
+_xlsx_tmp/
+出（入库）表 - .XLSx
+
+# 系统文件
+Thumbs.db
+.DS_Store

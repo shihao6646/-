@@ -1,0 +1,7 @@
+{
+  "operator": "管理员",
+  "data_dir": "data/",
+  "images_dir": "images/",
+  "last_backup_date": "",
+  "password_hash": ""
+}
